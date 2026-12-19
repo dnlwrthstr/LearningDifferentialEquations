@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Datasets downloaded by the notebooks (never committed)
+data/
