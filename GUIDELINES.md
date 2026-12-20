@@ -4,7 +4,7 @@ The specification every notebook in this repository follows. Read it before crea
 
 The repository teaches differential equations in one folder, `notebooks/`: eight numbered notebooks, from a single rate of change to stochastic differential equations and the heat equation, built in numpy (with sympy for symbolic checks).
 
-It is the fifth repository of a series. It builds on `../LearningLinearAlgebra`, `../LearningCalculus` and `../LearningProbability`, and its results are applied in `../LearningNeuralNetworks/dynamics/`.
+It is the fifth repository of a series. It builds on `../LearningLinearAlgebra`, `../LearningCalculus` and `../LearningProbability`, and its results are applied in `../LearningNeuralNetworks/04_dynamics/`.
 
 ---
 
@@ -50,7 +50,7 @@ Every notebook has these sections, in this order, with these numbered headings.
 
 ### 1. Introduction
 
-- **Why this matters** — why the topic matters, where it shows up in science and in AI (with a pointer to the `dynamics/` notebook of LearningNeuralNetworks that applies it, once that exists).
+- **Why this matters** — why the topic matters, where it shows up in science and in AI (with a pointer to the `04_dynamics/` notebook of LearningNeuralNetworks that applies it, once that exists).
 - **What you will be able to do** — concrete skills.
 - **Prerequisites** — a list of links: the earlier notebooks of this series, and the specific notebooks in the sibling repositories the topic relies on, as relative links (`../../LearningCalculus/hypersklill/04_integrals/`). Link a specific folder or notebook, never a whole course.
 

@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A personal learning project on differential equations, the fifth in a series of repositories alongside `../LearningLinearAlgebra`, `../LearningCalculus`, `../LearningProbability` and `../LearningNeuralNetworks`. The deliverables are educational Jupyter notebooks. There is no application code, build system, or test suite.
 
-The math lives here; the neural-network applications (gradient flow, momentum as a heavy ball, ResNets and neural ODEs, diffusion models) live in `../LearningNeuralNetworks/dynamics/` and link back to these notebooks.
+The math lives here; the neural-network applications (gradient flow, momentum as a heavy ball, ResNets and neural ODEs, diffusion models) live in `../LearningNeuralNetworks/04_dynamics/` and link back to these notebooks.
 
 ## Structure
 
@@ -24,7 +24,7 @@ Follow GUIDELINES.md. The essentials:
 - Write every solver by hand in numpy; use sympy (and optionally a guarded scipy import) only to check.
 - Title cells end with "This is notebook N of 8 in the **Differential Equations** series."
 - The Introduction has a **Prerequisites** list linking specific notebooks in the sibling repositories (relative links like `../../LearningCalculus/hypersklill/04_integrals/`).
-- The Conclusion ends with a **Next** paragraph hinting at the following notebook's topic; notebook 08 points to `../LearningNeuralNetworks/dynamics/`.
+- The Conclusion ends with a **Next** paragraph hinting at the following notebook's topic; notebook 08 points to `../LearningNeuralNetworks/04_dynamics/`.
 - Write prose that stays true from run to run: exact numbers only where printed deterministically (closed forms, fixed seeds).
 - Currency dollar signs: never write a literal `$` in prose (PyCharm pairs it with the next math `$`); write amounts as code spans.
 - Before finishing: verify the notebook JSON is valid, all cells render, and code runs.

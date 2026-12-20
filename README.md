@@ -7,7 +7,7 @@ This is the fifth repository of a series. It builds on three foundations and fee
 - [LearningLinearAlgebra](../LearningLinearAlgebra/): eigenvalues and eigenvectors, which solve linear systems of ODEs.
 - [LearningCalculus](../LearningCalculus/): derivatives, integrals, the chain rule, gradient descent.
 - [LearningProbability](../LearningProbability/): the normal distribution, variance and the central limit theorem, needed for stochastic equations.
-- [LearningNeuralNetworks](../LearningNeuralNetworks/): its `dynamics/` folder applies these notebooks to training dynamics, residual networks and diffusion models.
+- [LearningNeuralNetworks](../LearningNeuralNetworks/): its `04_dynamics/` folder applies these notebooks to training dynamics, residual networks and diffusion models.
 
 ## Project Structure
 
