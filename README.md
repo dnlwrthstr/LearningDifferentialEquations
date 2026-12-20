@@ -18,13 +18,13 @@ This is the fifth repository of a series. It builds on three foundations and fee
 | 01 | [What Is a Differential Equation](./notebooks/01_what_is_a_differential_equation.ipynb) | rates of change, initial value problems, slope fields, exponential growth and decay, existence and uniqueness | every continuous-time model |
 | 02 | [First-Order Equations by Hand](./notebooks/02_first_order_equations_by_hand.ipynb) | separable equations, linear equations and integrating factors, the logistic equation, checking with sympy | closed-form solutions to compare solvers against |
 | 03 | [Numerical Methods](./notebooks/03_numerical_methods.ipynb) | Euler's method, local and global error, order of accuracy, midpoint and RK4, step size and stability, stiffness | gradient descent as Euler's method; ODE solvers in neural ODEs |
-| 04 | Second-Order Equations | the harmonic oscillator, damping regimes, energy, rewriting as a first-order system | momentum as a heavy ball |
+| 04 | [Second-Order Equations](./notebooks/04_second_order_equations.ipynb) | the harmonic oscillator, the characteristic equation, damping regimes, energy, forcing and resonance, the leapfrog integrator | momentum as a heavy ball; leapfrog in Hamiltonian Monte Carlo |
 | 05 | Linear Systems and Eigenvalues | x' = Ax, eigenvector solutions, the matrix exponential, phase portraits (node, saddle, spiral, center) | gradient descent on a quadratic; stability of training |
 | 06 | Nonlinear Systems and Stability | equilibria, linearization with the Jacobian, Lyapunov functions, gradient systems | why gradient flow always decreases the loss |
 | 07 | Stochastic Differential Equations | Brownian motion, Euler–Maruyama, the Ornstein–Uhlenbeck process, stationary distributions | SGD noise; the forward process of diffusion models |
 | 08 | Diffusion and the Heat Equation | a first PDE, finite differences, the Fokker–Planck equation (how an SDE's density evolves) | diffusion models |
 
-**Status:** in progress. Notebooks 01–03 are complete and execute end to end; the others will be added in order.
+**Status:** in progress. Notebooks 01–04 are complete and execute end to end; the others will be added in order.
 
 ### [Scripts](./scripts/)
 
