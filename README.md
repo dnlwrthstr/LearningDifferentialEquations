@@ -21,10 +21,10 @@ This is the fifth repository of a series. It builds on three foundations and fee
 | 04 | [Second-Order Equations](./notebooks/04_second_order_equations.ipynb) | the harmonic oscillator, the characteristic equation, damping regimes, energy, forcing and resonance, the leapfrog integrator | momentum as a heavy ball; leapfrog in Hamiltonian Monte Carlo |
 | 05 | [Linear Systems and Eigenvalues](./notebooks/05_linear_systems_and_eigenvalues.ipynb) | x' = Ax, eigenvector solutions, the matrix exponential, phase portraits (node, saddle, spiral, center) | gradient descent on a quadratic; stability of training |
 | 06 | [Nonlinear Systems and Stability](./notebooks/06_nonlinear_systems_and_stability.ipynb) | equilibria, linearization with the Jacobian, conserved quantities, Lyapunov functions, gradient systems, descent–ascent games, limit cycles, bifurcations | why gradient flow always decreases the loss; why GAN training rotates |
-| 07 | Stochastic Differential Equations | Brownian motion, Euler–Maruyama, the Ornstein–Uhlenbeck process, stationary distributions | SGD noise; the forward process of diffusion models |
+| 07 | [Stochastic Differential Equations](./notebooks/07_stochastic_differential_equations.ipynb) | Brownian motion, Euler–Maruyama (strong and weak order), the Ornstein–Uhlenbeck process, stationary distributions, Itô's rule, Langevin dynamics | Langevin sampling; SGD noise and the η/B temperature; the forward process of diffusion models |
 | 08 | Diffusion and the Heat Equation | a first PDE, finite differences, the Fokker–Planck equation (how an SDE's density evolves) | diffusion models |
 
-**Status:** in progress. Notebooks 01–06 are complete and execute end to end; the others will be added in order.
+**Status:** in progress. Notebooks 01–07 are complete and execute end to end; the others will be added in order.
 
 ### [Scripts](./scripts/)
 
