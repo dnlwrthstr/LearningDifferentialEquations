@@ -15,7 +15,7 @@ This is the fifth repository of a series. It builds on three foundations and fee
 
 | # | Notebook | What it covers | Where it shows up in AI |
 |---|---|---|---|
-| 01 | What Is a Differential Equation | rates of change, initial value problems, slope fields, exponential growth and decay, existence and uniqueness | every continuous-time model |
+| 01 | [What Is a Differential Equation](./notebooks/01_what_is_a_differential_equation.ipynb) | rates of change, initial value problems, slope fields, exponential growth and decay, existence and uniqueness | every continuous-time model |
 | 02 | First-Order Equations by Hand | separable equations, linear equations and integrating factors, the logistic equation, checking with sympy | closed-form solutions to compare solvers against |
 | 03 | Numerical Methods | Euler's method, local and global error, order of accuracy, midpoint and RK4, step size and stability, stiffness | gradient descent as Euler's method; ODE solvers in neural ODEs |
 | 04 | Second-Order Equations | the harmonic oscillator, damping regimes, energy, rewriting as a first-order system | momentum as a heavy ball |
@@ -24,7 +24,7 @@ This is the fifth repository of a series. It builds on three foundations and fee
 | 07 | Stochastic Differential Equations | Brownian motion, Euler–Maruyama, the Ornstein–Uhlenbeck process, stationary distributions | SGD noise; the forward process of diffusion models |
 | 08 | Diffusion and the Heat Equation | a first PDE, finite differences, the Fokker–Planck equation (how an SDE's density evolves) | diffusion models |
 
-**Status:** planned. No notebook is written yet; they will be added in order.
+**Status:** in progress. Notebook 01 is complete and executes end to end; the others will be added in order.
 
 ### [Scripts](./scripts/)
 

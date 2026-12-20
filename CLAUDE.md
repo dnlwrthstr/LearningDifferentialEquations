@@ -10,9 +10,9 @@ The math lives here; the neural-network applications (gradient flow, momentum as
 
 ## Structure
 
-- `notebooks/`: eight numbered notebooks (see the table in `README.md`), numpy and sympy only. Planned, written in order.
+- `notebooks/`: eight numbered notebooks (see the table in `README.md`), numpy and sympy only, written in order. 01 is complete; 02–08 are planned (create them complete, never as outlines).
 - `notebooks/img/`: the concept sheets embedded in the notebooks.
-- `scripts/`: generators for the concept sheets.
+- `scripts/`: generators for the concept sheets, `make_NN_concept_images.py` per notebook, sharing `viz_style.py` (copied from LearningNeuralNetworks). Each recomputes the sheet's numbers and asserts them against the values the notebook prints, copied into the script as constants; rerun it after changing those numbers: `/opt/anaconda3/bin/python scripts/make_01_concept_images.py`.
 - `GUIDELINES.md`: the authoritative spec for how every notebook must be written. Read it before creating or editing a notebook.
 
 ## Creating notebooks
