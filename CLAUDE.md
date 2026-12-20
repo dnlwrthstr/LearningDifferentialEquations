@@ -10,7 +10,7 @@ The math lives here; the neural-network applications (gradient flow, momentum as
 
 ## Structure
 
-- `notebooks/`: eight numbered notebooks (see the table in `README.md`), numpy and sympy only, written in order. 01 and 02 are complete; 03–08 are planned (create them complete, never as outlines).
+- `notebooks/`: eight numbered notebooks (see the table in `README.md`), numpy and sympy only, written in order. 01–03 are complete; 04–08 are planned (create them complete, never as outlines).
 - `notebooks/img/`: the concept sheets embedded in the notebooks.
 - `scripts/`: generators for the concept sheets, `make_NN_concept_images.py` per notebook, sharing `viz_style.py` (copied from LearningNeuralNetworks). Each recomputes the sheet's numbers and asserts them against the values the notebook prints, copied into the script as constants; rerun it after changing those numbers: `/opt/anaconda3/bin/python scripts/make_01_concept_images.py`.
 - `GUIDELINES.md`: the authoritative spec for how every notebook must be written. Read it before creating or editing a notebook.
@@ -21,7 +21,7 @@ Follow GUIDELINES.md. The essentials:
 
 - Standard section order: Introduction → Theory (markdown + LaTeX) → Worked Examples → Python Examples → Visualizations → Exercises (basic/intermediate/advanced) → Solutions → Conclusion.
 - Explain each topic in layers: intuition first, then formal definition, worked examples, visuals, code, exercises.
-- Write every solver by hand in numpy; use sympy (and optionally a guarded scipy import) only to check.
+- Write every solver by hand in numpy; use sympy (and optionally a guarded scipy import) only to check. scipy is in Anaconda but not in the PyCharm venv, so any scipy use must be optional (notebook 03, section 4.7 shows the pattern).
 - Title cells end with "This is notebook N of 8 in the **Differential Equations** series."
 - The Introduction has a **Prerequisites** list linking specific notebooks in the sibling repositories (relative links like `../../LearningCalculus/hypersklill/04_integrals/`).
 - The Conclusion ends with a **Next** paragraph hinting at the following notebook's topic; notebook 08 points to `../LearningNeuralNetworks/04_dynamics/`.
